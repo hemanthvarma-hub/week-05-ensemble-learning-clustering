@@ -1,0 +1,3 @@
+CLUSTERING OBSERVATIONS
+=======================
+K-means used k=3 and assigned all 30 observations to a cluster.\nDBSCAN used eps=0.55 and min_samples=3; it identified 2 noise point(s).\nPCA coordinates provide a two-dimensional representation for plotting.\nCluster IDs are arbitrary labels; swapping IDs does not change group membership.\nThe dataset is synthetic and does not represent real customers.\n

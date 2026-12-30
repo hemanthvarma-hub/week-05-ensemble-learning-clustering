@@ -1,0 +1,4 @@
+method,clusters_found,noise_points,silhouette_score
+K-means,3,0,0.7898664480280553
+Hierarchical,3,0,0.7898664480280553
+DBSCAN,3,1,0.7972039824076697

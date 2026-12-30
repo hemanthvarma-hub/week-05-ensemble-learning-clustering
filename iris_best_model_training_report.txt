@@ -1,0 +1,9 @@
+Best mean CV accuracy model: AdaBoost\nNote: the following classification report is on the full training dataset,\nso use the cross-validation metrics in classification_metrics.csv for model comparison.\n\n              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        50
+  versicolor       0.98      0.96      0.97        50
+   virginica       0.96      0.98      0.97        50
+
+    accuracy                           0.98       150
+   macro avg       0.98      0.98      0.98       150
+weighted avg       0.98      0.98      0.98       150
